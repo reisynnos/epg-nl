@@ -1,7 +1,8 @@
-"""Bouwt een EPG die past op de zender-ID's (tvg-id) van de IPTV-afspeellijst.
+"""Bouwt een EPG die past op de zenders van de IPTV-afspeellijst.
 
-Haalt de Nederlandse gids van epgshare01 op, hernoemt de zenders volgens
-mapping.json (ID in afspeellijst -> ID in epgshare) en schrijft epg.xml.gz.
+Haalt de Nederlandse gids van epgshare01 op en zet elke zender om volgens
+mapping.json: "id" = tvg-id in de afspeellijst, "naam" = zendernaam in de
+afspeellijst, "bron" = zender-ID in epgshare. Schrijft epg.xml.gz.
 """
 import copy
 import gzip
@@ -16,8 +17,8 @@ with open("mapping.json", encoding="utf-8") as f:
     mapping = json.load(f)
 
 per_bron = {}
-for doel, bron in mapping.items():
-    per_bron.setdefault(bron, []).append(doel)
+for regel in mapping:
+    per_bron.setdefault(regel["bron"], []).append(regel)
 
 req = urllib.request.Request(BRON, headers={"User-Agent": "Mozilla/5.0 (epg-nl)"})
 with urllib.request.urlopen(req, timeout=180) as r:
@@ -28,20 +29,25 @@ root = ET.fromstring(data)
 uit = ET.Element("tv", root.attrib)
 zenders = {c.get("id"): c for c in root.findall("channel")}
 
-for bron, doelen in per_bron.items():
+gekoppeld = 0
+for bron, regels in per_bron.items():
     c = zenders.get(bron)
     if c is None:
         continue
-    for doel in doelen:
+    for regel in regels:
         n = copy.deepcopy(c)
-        n.set("id", doel)
+        n.set("id", regel["id"])
+        naam = ET.Element("display-name")
+        naam.text = regel["naam"]
+        n.insert(0, naam)
         uit.append(n)
+        gekoppeld += 1
 
 aantal = 0
 for p in root.findall("programme"):
-    for doel in per_bron.get(p.get("channel"), []):
+    for regel in per_bron.get(p.get("channel"), []):
         n = copy.deepcopy(p)
-        n.set("channel", doel)
+        n.set("channel", regel["id"])
         uit.append(n)
         aantal += 1
 
@@ -51,7 +57,7 @@ with open("epg.xml.gz", "wb") as f:
         gz.write(xml)
 
 ontbreekt = sorted(b for b in per_bron if b not in zenders)
-print(f"Zenders gekoppeld: {len(mapping) - sum(len(per_bron[b]) for b in ontbreekt)} van {len(mapping)}")
+print(f"Zenders gekoppeld: {gekoppeld} van {len(mapping)}")
 print(f"Programma's: {aantal}")
 if ontbreekt:
     print("Niet gevonden in bron:", ", ".join(ontbreekt))

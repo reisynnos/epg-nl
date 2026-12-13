@@ -1,78 +1,667 @@
-{
-  "NPO 1 [TV]": "NPO.1.nl",
-  "NPO 1 Extra [TV]": "NPO.1.Extra.nl",
-  "NPO 2 [TV]": "NPO.2.nl",
-  "NPO 2 Extra [TV]": "NPO.2.Extra.nl",
-  "NPO 3 [TV]": "NPO.3.nl",
-  "NPO Politiek en Nieuws [TV]": "NPO.Politiek.en.Nieuws.nl",
-  "RTL4 [TV]": "RTL.4.nl",
-  "RTL5 [TV]": "RTL.5.nl",
-  "RTL7 [TV]": "RTL.7.nl",
-  "RTL8 [TV]": "RTL.8.nl",
-  "RTL Z [TV]": "RTL.Z.nl",
-  "RTL Crime": "RTL.Crime.nl",
-  "RTL Lounge [TV]": "RTL.Lounge.nl",
-  "RTL Telekids [TV]": "RTL.Telekids.nl",
-  "NET5 [TV]": "Net5.nl",
-  "SBS6 [TV]": "SBS6.nl",
-  "SBS9 [TV]": "SBS9.nl",
-  "Veronica / DisneyXD [TV]": "Veronica./.Disney.Jr..nl",
-  "Comedy Central [TV]": "Comedy.Central.nl",
-  "Eurosport 1 [TV]": "Eurosport.1.nl",
-  "Eurosport 2 [TV]": "Eurosport.2.nl",
-  "ESPN 1 [TV]": "ESPN.nl",
-  "ESPN 2 [TV]": "ESPN.2.nl",
-  "ESPN 3 [TV]": "ESPN.3.nl",
-  "ESPN 4 [TV]": "ESPN.4.nl",
-  "Film1 Action [TV]": "Film1.Action.nl",
-  "Film1 Drama [TV]": "Film1.Drama.nl",
-  "Film1 Family [TV]": "Film1.Family.nl",
-  "Film1 Premiere [TV]": "Film1.Premiere.nl",
-  "Shorts TV [TV]": "Shorts.TV.nl",
-  "24 Kitchen [TV]": "24Kitchen.nl",
-  "Crime+Investigation [TV]": "Crime+Investigation.nl",
-  "Family 7": "Family7.nl",
-  "FashionTV [TV]": "Fashion.TV.HD.nl",
-  "ID [TV]": "ID.nl",
-  "Investigation Discovery": "ID.nl",
-  "ONS [TV]": "ONS.nl",
-  "OUTtv [TV]": "OUTTV.nl",
-  "TLC [TV]": "TLC.nl",
-  "Animal Planet [TV]": "Animal.Planet.nl",
-  "Discovery [TV]": "Discovery.nl",
-  "Discovery Science [TV]": "Discovery.Science.nl",
-  "HISTORY [TV]": "HISTORY.nl",
-  "Horse & Country TV [TV]": "Horse.&.Country.TV.nl",
-  "LoveNature": "Love.Nature.nl",
-  "National Geographic [TV]": "National.Geographic.nl",
-  "Nat Geo Wild [TV]": "National.Geographic.WILD.nl",
-  "BabyTV [TV]": "BabyTV.nl",
-  "Disney Channel [TV]": "Disney.Channel.nl",
-  "Nick Jr. [TV]": "Nick.Jr..nl",
-  "Nick Toons [TV]": "Nicktoons.nl",
-  "Nickelodeon [TV]": "Nickelodeon.nl",
-  "Cartoon Network [TV]": "Cartoon.Network.nl",
-  "100% NL TV [TV]": "100%.NL.TV.nl",
-  "192TV [TV]": "192TV.nl",
-  "TV 538 [TV]": "TV538.nl",
-  "Stingray DJAZZ [TV]": "Stingray.DJAZZ.nl",
-  "Mezzo [TV]": "Mezzo.nl",
-  "MTV": "MTV.nl",
-  "SLAM!TV [TV]": "SLAM!TV.nl",
-  "TV Oranje [TV]": "TV.Oranje.nl",
-  "XITE [TV]": "XITE.nl",
-  "BBC First [TV]": "BBC.NL.nl",
-  "RTV-7": "RTV7.nl",
-  "AT5": "AT5.nl",
-  "L1 TV": "L1.TV.nl",
-  "TV Rijnmond [TV]": "RTV.Rijnmond.nl",
-  "Omroep Brabant [TV]": "Omroep.Brabant.nl",
-  "Omroep Flevoland [TV]": "Omroep.Flevoland.nl",
-  "Omroep Zeeland [TV]": "Omroep.Zeeland.nl",
-  "Omroep Gelderland [TV]": "Omroep.Gelderland.nl",
-  "RTV Utrecht [TV]": "RTV.Utrecht.nl",
-  "RTV Drenthe [TV]": "RTV.Drenthe.nl",
-  "RTV Noord [TV]": "RTV.Noord.nl",
-  "RTV Oost [TV]": "Oost.nl",
-  "TV West [TV]": "RTV.West.nl"
-}
+[
+ {
+  "id": "NPO 1 [TV]",
+  "naam": "NL: NPO 1",
+  "bron": "NPO.1.nl"
+ },
+ {
+  "id": "NPO 1 Extra [TV]",
+  "naam": "NL: NPO 1 EXTRA",
+  "bron": "NPO.1.Extra.nl"
+ },
+ {
+  "id": "NPO 2 [TV]",
+  "naam": "NL: NPO 2",
+  "bron": "NPO.2.nl"
+ },
+ {
+  "id": "NPO 2 Extra [TV]",
+  "naam": "NL: NPO 2 EXTRA",
+  "bron": "NPO.2.Extra.nl"
+ },
+ {
+  "id": "NPO 3 [TV]",
+  "naam": "NL: NPO 3",
+  "bron": "NPO.3.nl"
+ },
+ {
+  "id": "NPO Politiek en Nieuws [TV]",
+  "naam": "NL: NPO POLITIEK EN NIEUWS",
+  "bron": "NPO.Politiek.en.Nieuws.nl"
+ },
+ {
+  "id": "RTL4 [TV]",
+  "naam": "NL: RTL 4",
+  "bron": "RTL.4.nl"
+ },
+ {
+  "id": "RTL5 [TV]",
+  "naam": "NL: RTL 5",
+  "bron": "RTL.5.nl"
+ },
+ {
+  "id": "RTL7 [TV]",
+  "naam": "NL: RTL 7",
+  "bron": "RTL.7.nl"
+ },
+ {
+  "id": "RTL8 [TV]",
+  "naam": "NL: RTL 8",
+  "bron": "RTL.8.nl"
+ },
+ {
+  "id": "RTL Z [TV]",
+  "naam": "NL: RTL Z",
+  "bron": "RTL.Z.nl"
+ },
+ {
+  "id": "RTL Crime",
+  "naam": "NL: RTL CRIME",
+  "bron": "RTL.Crime.nl"
+ },
+ {
+  "id": "RTL Lounge [TV]",
+  "naam": "NL: RTL LOUNGE",
+  "bron": "RTL.Lounge.nl"
+ },
+ {
+  "id": "RTL Telekids [TV]",
+  "naam": "NL: RTL TELEKIDS",
+  "bron": "RTL.Telekids.nl"
+ },
+ {
+  "id": "NET5 [TV]",
+  "naam": "NL: NET 5",
+  "bron": "Net5.nl"
+ },
+ {
+  "id": "SBS6 [TV]",
+  "naam": "NL: SBS 6",
+  "bron": "SBS6.nl"
+ },
+ {
+  "id": "SBS9 [TV]",
+  "naam": "NL: SBS 9",
+  "bron": "SBS9.nl"
+ },
+ {
+  "id": "Veronica / DisneyXD [TV]",
+  "naam": "NL: VERONICA / DISNEY XD",
+  "bron": "Veronica./.Disney.Jr..nl"
+ },
+ {
+  "id": "Comedy Central [TV]",
+  "naam": "NL: COMEDY CENTRAL",
+  "bron": "Comedy.Central.nl"
+ },
+ {
+  "id": "Eurosport 1 [TV]",
+  "naam": "NL: EUROSPORT 1",
+  "bron": "Eurosport.1.nl"
+ },
+ {
+  "id": "Eurosport 2 [TV]",
+  "naam": "NL: EUROSPORT 2",
+  "bron": "Eurosport.2.nl"
+ },
+ {
+  "id": "ESPN 1 [TV]",
+  "naam": "NL: ESPN 1",
+  "bron": "ESPN.nl"
+ },
+ {
+  "id": "ESPN 2 [TV]",
+  "naam": "NL: ESPN 2",
+  "bron": "ESPN.2.nl"
+ },
+ {
+  "id": "ESPN 3 [TV]",
+  "naam": "NL: ESPN 3",
+  "bron": "ESPN.3.nl"
+ },
+ {
+  "id": "ESPN 4 [TV]",
+  "naam": "NL: ESPN 4",
+  "bron": "ESPN.4.nl"
+ },
+ {
+  "id": "Film1 Action [TV]",
+  "naam": "NL: FILM 1 ACTION",
+  "bron": "Film1.Action.nl"
+ },
+ {
+  "id": "Film1 Drama [TV]",
+  "naam": "NL: FILM 1 DRAMA",
+  "bron": "Film1.Drama.nl"
+ },
+ {
+  "id": "Film1 Family [TV]",
+  "naam": "NL: FILM 1 FAMILY",
+  "bron": "Film1.Family.nl"
+ },
+ {
+  "id": "Film1 Premiere [TV]",
+  "naam": "NL: FILM 1 PREMIERE",
+  "bron": "Film1.Premiere.nl"
+ },
+ {
+  "id": "Shorts TV [TV]",
+  "naam": "NL: SHORTS TV",
+  "bron": "Shorts.TV.nl"
+ },
+ {
+  "id": "24 Kitchen [TV]",
+  "naam": "NL: 24 KITCHEN",
+  "bron": "24Kitchen.nl"
+ },
+ {
+  "id": "Crime+Investigation [TV]",
+  "naam": "NL: CRIME & INVESTIGATION",
+  "bron": "Crime+Investigation.nl"
+ },
+ {
+  "id": "Family 7",
+  "naam": "NL: FAMILY 7",
+  "bron": "Family7.nl"
+ },
+ {
+  "id": "FashionTV [TV]",
+  "naam": "NL: FASHION TV",
+  "bron": "Fashion.TV.HD.nl"
+ },
+ {
+  "id": "ID [TV]",
+  "naam": "NL: ID",
+  "bron": "ID.nl"
+ },
+ {
+  "id": "Investigation Discovery",
+  "naam": "NL: DISCOVERY ID",
+  "bron": "ID.nl"
+ },
+ {
+  "id": "ONS [TV]",
+  "naam": "NL: ONS TV",
+  "bron": "ONS.nl"
+ },
+ {
+  "id": "OUTtv [TV]",
+  "naam": "NL: OUT TV",
+  "bron": "OUTTV.nl"
+ },
+ {
+  "id": "TLC [TV]",
+  "naam": "NL: TLC",
+  "bron": "TLC.nl"
+ },
+ {
+  "id": "Animal Planet [TV]",
+  "naam": "NL: ANIMAL PLANET",
+  "bron": "Animal.Planet.nl"
+ },
+ {
+  "id": "Discovery [TV]",
+  "naam": "NL: DISCOVERY CHANNEL",
+  "bron": "Discovery.nl"
+ },
+ {
+  "id": "Discovery Science [TV]",
+  "naam": "NL: DISCOVERY SCIENCE",
+  "bron": "Discovery.Science.nl"
+ },
+ {
+  "id": "HISTORY [TV]",
+  "naam": "NL: HISTORY CHANNEL",
+  "bron": "HISTORY.nl"
+ },
+ {
+  "id": "Horse & Country TV [TV]",
+  "naam": "NL: HORSE & COUNTRY",
+  "bron": "Horse.&.Country.TV.nl"
+ },
+ {
+  "id": "LoveNature",
+  "naam": "NL: LOVE NATURE",
+  "bron": "Love.Nature.nl"
+ },
+ {
+  "id": "National Geographic [TV]",
+  "naam": "NL: NAT GEO",
+  "bron": "National.Geographic.nl"
+ },
+ {
+  "id": "Nat Geo Wild [TV]",
+  "naam": "NL: NAT GEO WILD",
+  "bron": "National.Geographic.WILD.nl"
+ },
+ {
+  "id": "BabyTV [TV]",
+  "naam": "NL: BABY TV",
+  "bron": "BabyTV.nl"
+ },
+ {
+  "id": "Disney Channel [TV]",
+  "naam": "NL: DISNEY CHANNEL",
+  "bron": "Disney.Channel.nl"
+ },
+ {
+  "id": "Nick Jr. [TV]",
+  "naam": "NL: NICK JR",
+  "bron": "Nick.Jr..nl"
+ },
+ {
+  "id": "Nick Toons [TV]",
+  "naam": "NL: NICK TOONS",
+  "bron": "Nicktoons.nl"
+ },
+ {
+  "id": "Nickelodeon [TV]",
+  "naam": "NL: NICKELODEON",
+  "bron": "Nickelodeon.nl"
+ },
+ {
+  "id": "Cartoon Network [TV]",
+  "naam": "NL: CARTOON NETWORK",
+  "bron": "Cartoon.Network.nl"
+ },
+ {
+  "id": "100% NL TV [TV]",
+  "naam": "NL: 100% NL TV",
+  "bron": "100%.NL.TV.nl"
+ },
+ {
+  "id": "192TV [TV]",
+  "naam": "NL: 192TV",
+  "bron": "192TV.nl"
+ },
+ {
+  "id": "TV 538 [TV]",
+  "naam": "NL: TV 538",
+  "bron": "TV538.nl"
+ },
+ {
+  "id": "Stingray DJAZZ [TV]",
+  "naam": "NL: DJAZZ TV",
+  "bron": "Stingray.DJAZZ.nl"
+ },
+ {
+  "id": "Mezzo [TV]",
+  "naam": "NL: MEZZO",
+  "bron": "Mezzo.nl"
+ },
+ {
+  "id": "MTV",
+  "naam": "NL: MTV",
+  "bron": "MTV.nl"
+ },
+ {
+  "id": "SLAM!TV [TV]",
+  "naam": "NL: SLAM! TV",
+  "bron": "SLAM!TV.nl"
+ },
+ {
+  "id": "TV Oranje [TV]",
+  "naam": "NL: TV ORANJE",
+  "bron": "TV.Oranje.nl"
+ },
+ {
+  "id": "XITE [TV]",
+  "naam": "NL: XITE",
+  "bron": "XITE.nl"
+ },
+ {
+  "id": "BBC First [TV]",
+  "naam": "NL: BBC FIRST",
+  "bron": "BBC.NL.nl"
+ },
+ {
+  "id": "RTV-7",
+  "naam": "NL: RTV 7",
+  "bron": "RTV7.nl"
+ },
+ {
+  "id": "AT5",
+  "naam": "NL: AT5",
+  "bron": "AT5.nl"
+ },
+ {
+  "id": "L1 TV",
+  "naam": "NL: L1 TV LIMBURG",
+  "bron": "L1.TV.nl"
+ },
+ {
+  "id": "TV Rijnmond [TV]",
+  "naam": "NL: TV RIJNMOND",
+  "bron": "RTV.Rijnmond.nl"
+ },
+ {
+  "id": "Omroep Brabant [TV]",
+  "naam": "NL: OMROEP BRABANT",
+  "bron": "Omroep.Brabant.nl"
+ },
+ {
+  "id": "Omroep Flevoland [TV]",
+  "naam": "NL: OMROEP FLEVOLAND",
+  "bron": "Omroep.Flevoland.nl"
+ },
+ {
+  "id": "Omroep Zeeland [TV]",
+  "naam": "NL: OMROEP ZEELAND",
+  "bron": "Omroep.Zeeland.nl"
+ },
+ {
+  "id": "Omroep Gelderland [TV]",
+  "naam": "NL: OMROEP GELDERLAND",
+  "bron": "Omroep.Gelderland.nl"
+ },
+ {
+  "id": "RTV Utrecht [TV]",
+  "naam": "NL: RTV UTRECHT",
+  "bron": "RTV.Utrecht.nl"
+ },
+ {
+  "id": "RTV Drenthe [TV]",
+  "naam": "NL: TV DRENTHE",
+  "bron": "RTV.Drenthe.nl"
+ },
+ {
+  "id": "RTV Noord [TV]",
+  "naam": "NL: TV NOORD",
+  "bron": "RTV.Noord.nl"
+ },
+ {
+  "id": "RTV Oost [TV]",
+  "naam": "NL: TV OOST",
+  "bron": "Oost.nl"
+ },
+ {
+  "id": "TV West [TV]",
+  "naam": "NL: TV WEST",
+  "bron": "RTV.West.nl"
+ },
+ {
+  "id": "NL: OMROEP FRYSLAN",
+  "naam": "NL: OMROEP FRYSLAN",
+  "bron": "Omrop.Fryslân.nl"
+ },
+ {
+  "id": "NL: ZIGGO SPORT",
+  "naam": "NL: ZIGGO SPORT",
+  "bron": "Ziggo.Sport.1.nl"
+ },
+ {
+  "id": "NL: ZIGGO SPORT 2",
+  "naam": "NL: ZIGGO SPORT 2",
+  "bron": "Ziggo.Sport.2.nl"
+ },
+ {
+  "id": "NL: ZIGGO SPORT 3",
+  "naam": "NL: ZIGGO SPORT 3",
+  "bron": "Ziggo.Sport.3.nl"
+ },
+ {
+  "id": "NL: ZIGGO SPORT 4",
+  "naam": "NL: ZIGGO SPORT 4",
+  "bron": "Ziggo.Sport.4.nl"
+ },
+ {
+  "id": "NL: ZIGGO SPORT 5",
+  "naam": "NL: ZIGGO SPORT 5",
+  "bron": "Ziggo.Sport.5.nl"
+ },
+ {
+  "id": "NL: ZIGGO SPORT 6",
+  "naam": "NL: ZIGGO SPORT 6",
+  "bron": "Ziggo.Sport.6.nl"
+ },
+ {
+  "id": "NL: E! ENTERTAINMENT",
+  "naam": "NL: E! ENTERTAINMENT",
+  "bron": "E!.nl"
+ },
+ {
+  "id": "NL: DUCK TV",
+  "naam": "NL: DUCK TV",
+  "bron": "ducktv.nl"
+ },
+ {
+  "id": "NL: 2M",
+  "naam": "NL: 2M",
+  "bron": "2M.nl"
+ },
+ {
+  "id": "NL: ALJAZEERA ENGLISH",
+  "naam": "NL: ALJAZEERA ENGLISH",
+  "bron": "Aljazeera.English.nl"
+ },
+ {
+  "id": "NL: ARD",
+  "naam": "NL: ARD",
+  "bron": "ARD.nl"
+ },
+ {
+  "id": "NL: ARTE",
+  "naam": "NL: ARTE",
+  "bron": "Arte.nl"
+ },
+ {
+  "id": "NL: BBC NEWS",
+  "naam": "NL: BBC NEWS",
+  "bron": "BBC.News.nl"
+ },
+ {
+  "id": "NL: BBC ONE",
+  "naam": "NL: BBC ONE",
+  "bron": "BBC.One.nl"
+ },
+ {
+  "id": "NL: BBC TWO",
+  "naam": "NL: BBC TWO",
+  "bron": "BBC.Two.nl"
+ },
+ {
+  "id": "NL: CARTOONITO",
+  "naam": "NL: CARTOONITO",
+  "bron": "Cartoonito.nl"
+ },
+ {
+  "id": "NL: CNBC EUROPE",
+  "naam": "NL: CNBC EUROPE",
+  "bron": "CNBC.Europe.nl"
+ },
+ {
+  "id": "NL: CNN",
+  "naam": "NL: CNN",
+  "bron": "CNN.nl"
+ },
+ {
+  "id": "NL: CURIOSITY CHANNEL",
+  "naam": "NL: CURIOSITY CHANNEL",
+  "bron": "Curiosity.Channel.nl"
+ },
+ {
+  "id": "NL: DANCE TELEVISION",
+  "naam": "NL: DANCE TELEVISION",
+  "bron": "DanceTelevision.nl"
+ },
+ {
+  "id": "NL: DREAMWORKS",
+  "naam": "NL: DREAMWORKS",
+  "bron": "Dreamworks.nl"
+ },
+ {
+  "id": "NL: VRT 1",
+  "naam": "NL: VRT 1",
+  "bron": "VRT.1.nl"
+ },
+ {
+  "id": "NL: EURONEWS",
+  "naam": "NL: EURONEWS",
+  "bron": "Euronews.nl"
+ },
+ {
+  "id": "NL: EUROSPORT 1 4K",
+  "naam": "NL: EUROSPORT 1 4K",
+  "bron": "Eurosport.1.nl"
+ },
+ {
+  "id": "NL: EUROSPORT 2 4K",
+  "naam": "NL: EUROSPORT 2 4K",
+  "bron": "Eurosport.2.nl"
+ },
+ {
+  "id": "NL: FILMBOX",
+  "naam": "NL: FILMBOX",
+  "bron": "FilmBox.nl"
+ },
+ {
+  "id": "NL: HGTV",
+  "naam": "NL: HGTV",
+  "bron": "HGTV.nl"
+ },
+ {
+  "id": "NL: HISTORY",
+  "naam": "NL: HISTORY",
+  "bron": "HISTORY.nl"
+ },
+ {
+  "id": "NL: KETNET",
+  "naam": "NL: KETNET",
+  "bron": "Ketnet.nl"
+ },
+ {
+  "id": "NL: MEDIASET ITALIA",
+  "naam": "NL: MEDIASET ITALIA",
+  "bron": "Mediaset.Italia.nl"
+ },
+ {
+  "id": "NL: MYZEN",
+  "naam": "NL: MYZEN",
+  "bron": "MyZen.TV.nl"
+ },
+ {
+  "id": "NL: NDR",
+  "naam": "NL: NDR",
+  "bron": "NDR.nl"
+ },
+ {
+  "id": "NL: NH",
+  "naam": "NL: NH",
+  "bron": "NH.nl"
+ },
+ {
+  "id": "NL: NICKELODEON UKRAINE",
+  "naam": "NL: NICKELODEON UKRAINE",
+  "bron": "Nickelodeon.Ukraine.nl"
+ },
+ {
+  "id": "NL: NICKTOONS",
+  "naam": "NL: NICKTOONS",
+  "bron": "Nicktoons.nl"
+ },
+ {
+  "id": "NL: NJAM!",
+  "naam": "NL: NJAM!",
+  "bron": "njam!.nl"
+ },
+ {
+  "id": "NL: NPO POLITIEK",
+  "naam": "NL: NPO POLITIEK",
+  "bron": "NPO.Politiek.en.Nieuws.nl"
+ },
+ {
+  "id": "NL: POLITIEK & NIEUWS",
+  "naam": "NL: POLITIEK & NIEUWS",
+  "bron": "NPO.Politiek.en.Nieuws.nl"
+ },
+ {
+  "id": "NL: OMROEP WEST",
+  "naam": "NL: OMROEP WEST",
+  "bron": "RTV.West.nl"
+ },
+ {
+  "id": "NL: PARAMOUNT NETWORK",
+  "naam": "NL: PARAMOUNT NETWORK",
+  "bron": "Paramount.Network.nl"
+ },
+ {
+  "id": "NL: RTL",
+  "naam": "NL: RTL",
+  "bron": "RTL.nl"
+ },
+ {
+  "id": "NL: RTV DRENTHE",
+  "naam": "NL: RTV DRENTHE",
+  "bron": "RTV.Drenthe.nl"
+ },
+ {
+  "id": "NL: RTV NOORD",
+  "naam": "NL: RTV NOORD",
+  "bron": "RTV.Noord.nl"
+ },
+ {
+  "id": "NL: RTV OOST",
+  "naam": "NL: RTV OOST",
+  "bron": "Oost.nl"
+ },
+ {
+  "id": "NL: RTV RIJNMOND",
+  "naam": "NL: RTV RIJNMOND",
+  "bron": "RTV.Rijnmond.nl"
+ },
+ {
+  "id": "NL: SAT. 1",
+  "naam": "NL: SAT. 1",
+  "bron": "Sat..1.nl"
+ },
+ {
+  "id": "NL: STAR CHANNEL",
+  "naam": "NL: STAR CHANNEL",
+  "bron": "STAR.Channel.nl"
+ },
+ {
+  "id": "NL: STINGRAY CLASSICA",
+  "naam": "NL: STINGRAY CLASSICA",
+  "bron": "Stingray.Classica.nl"
+ },
+ {
+  "id": "NL: TRT TÜRK",
+  "naam": "NL: TRT TÜRK",
+  "bron": "TRT.Türk.nl"
+ },
+ {
+  "id": "NL: TV538",
+  "naam": "NL: TV538",
+  "bron": "TV538.nl"
+ },
+ {
+  "id": "NL: TV5MONDE",
+  "naam": "NL: TV5MONDE",
+  "bron": "TV5Monde.nl"
+ },
+ {
+  "id": "NL: TVE",
+  "naam": "NL: TVE",
+  "bron": "TVE.nl"
+ },
+ {
+  "id": "NL: VRT CANVAS",
+  "naam": "NL: VRT CANVAS",
+  "bron": "VRT.CANVAS.nl"
+ },
+ {
+  "id": "NL: WDR",
+  "naam": "NL: WDR",
+  "bron": "WDR.nl"
+ },
+ {
+  "id": "NL: ZDF",
+  "naam": "NL: ZDF",
+  "bron": "ZDF.nl"
+ },
+ {
+  "id": "NL: ZIGGO TV",
+  "naam": "NL: ZIGGO TV",
+  "bron": "Ziggo.TV.nl"
+ }
+]
